@@ -12,7 +12,7 @@
       "2018": 1,
       "2016": 4,
       "2000": 1,
-      "2026": 109
+      "2026": 110
     },
     "per_category": {
       "Tools & Libraries": 63,
@@ -21,8 +21,8 @@
       "Surrogate Models": 32,
       "By Facility Type": 12,
       "RF Systems": 7,
-      "Reinforcement Learning & Autonomous Systems": 35,
-      "Operations & Control": 10,
+      "Reinforcement Learning & Autonomous Systems": 36,
+      "Operations & Control": 11,
       "Reviews": 4,
       "Beamline Design & Simulation": 39,
       "Beam Diagnostics": 27,
@@ -33,7 +33,7 @@
     },
     "per_venue/journal": {
       "Radiation Detection Technology and Methods": 1,
-      "arXiv": 152,
+      "arXiv": 153,
       "SoftwareX": 1,
       "Thesis": 4,
       "Phys.Rev.Accel.Beams": 10,
@@ -94,7 +94,7 @@
     "per_keyword": {
       "optimization": 82,
       "surrogate model": 19,
-      "beam": 173,
+      "beam": 174,
       "reinforcement learning": 33,
       "diagnostics": 44,
       "control": 83,
@@ -187,10 +187,11 @@
       "2026-08": 16,
       "2026-09": 20,
       "2026-10": 10,
-      "2026-11": 13
+      "2026-11": 13,
+      "2026-12": 1
     },
-    "last_updated": "2026-12-01T21:47:18.797385+00:00",
-    "next_update": "2026-12-02T21:47:18.797385+00:00"
+    "last_updated": "2026-12-03T03:06:24.440183+00:00",
+    "next_update": "2026-12-04T03:06:24.440183+00:00"
   },
   "papers": {
     "doi:10.1007/s41605-025-00527-7": {
@@ -614,11 +615,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.6130756139755249
+          "score": 0.6130755543708801
         },
         {
           "label": "Operations & Control",
-          "score": 0.5249068140983582
+          "score": 0.5249068737030029
         }
       ],
       "keywords": [],
@@ -13182,6 +13183,10 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-03T01:52:29Z"
         }
       ],
       "history": [
@@ -13260,9 +13265,13 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:29Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:55Z"
+      "last_updated": "2026-12-03T01:52:29Z"
     },
     "arxiv:2604.19146": {
       "id": "arxiv:2604.19146",
@@ -19144,11 +19153,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.3959153890609741
+          "score": 0.39591535925865173
         },
         {
           "label": "Novel Applications",
-          "score": 0.38127297163009644
+          "score": 0.3812730610370636
         }
       ],
       "keywords": [],
@@ -32785,6 +32794,10 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-03T01:52:29Z"
         }
       ],
       "history": [
@@ -32928,9 +32941,13 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:29Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:55Z"
+      "last_updated": "2026-12-03T01:52:29Z"
     },
     "arxiv:2610.17241": {
       "id": "arxiv:2610.17241",
@@ -38134,6 +38151,14 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-01T20:38:04Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:13Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:31Z"
         }
       ],
       "history": [
@@ -38328,9 +38353,17 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:38Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:38Z"
+      "last_updated": "2026-12-03T01:52:11Z"
     },
     "arxiv:2611.08036": {
       "id": "arxiv:2611.08036",
@@ -38568,6 +38601,14 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-01T20:40:43Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:48:47Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-03T01:52:15Z"
         }
       ],
       "history": [
@@ -38754,9 +38795,17 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:53Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:26Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:53Z"
+      "last_updated": "2026-12-03T01:52:26Z"
     },
     "doi:10.1016/j.nima.2026.172199": {
       "id": "doi:10.1016/j.nima.2026.172199",
@@ -39296,6 +39345,22 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-01T20:40:38Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:48:47Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:31Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:50:05Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:52:11Z"
         }
       ],
       "history": [
@@ -39602,9 +39667,25 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:41Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:12Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:13Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:41Z"
+      "last_updated": "2026-12-03T01:52:13Z"
     },
     "arxiv:2611.10835": {
       "id": "arxiv:2611.10835",
@@ -39825,6 +39906,14 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-01T20:40:43Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:48:47Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-03T01:52:15Z"
         }
       ],
       "history": [
@@ -39983,9 +40072,17 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:53Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:26Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:53Z"
+      "last_updated": "2026-12-03T01:52:26Z"
     },
     "doi:10.1007/s44205-026-00229-2": {
       "id": "doi:10.1007/s44205-026-00229-2",
@@ -40161,6 +40258,10 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-03T01:52:29Z"
         }
       ],
       "history": [
@@ -40231,9 +40332,13 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:29Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:55Z"
+      "last_updated": "2026-12-03T01:52:29Z"
     },
     "arxiv:2611.22848": {
       "id": "arxiv:2611.22848",
@@ -40424,6 +40529,18 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-01T20:40:43Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:48:50Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:21Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-03T01:52:15Z"
         }
       ],
       "history": [
@@ -40566,9 +40683,21 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:53Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:26Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:53Z"
+      "last_updated": "2026-12-03T01:52:26Z"
     },
     "arxiv:2611.21902": {
       "id": "arxiv:2611.21902",
@@ -40663,6 +40792,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-01T20:37:55Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:21Z"
         }
       ],
       "history": [
@@ -40709,9 +40842,13 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:38Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:38Z"
+      "last_updated": "2026-12-03T01:52:11Z"
     },
     "arxiv:2611.21011": {
       "id": "arxiv:2611.21011",
@@ -40811,6 +40948,10 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-01T20:40:43Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-03T01:52:15Z"
         }
       ],
       "history": [
@@ -40861,9 +41002,13 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:53Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:26Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:53Z"
+      "last_updated": "2026-12-03T01:52:26Z"
     },
     "arxiv:2611.23625": {
       "id": "arxiv:2611.23625",
@@ -41081,6 +41226,22 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:48:47Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:00Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-03T01:52:15Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-03T01:52:29Z"
         }
       ],
       "history": [
@@ -41247,9 +41408,25 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:55Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:26Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:29Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:55Z"
+      "last_updated": "2026-12-03T01:52:29Z"
     },
     "arxiv:2611.23776": {
       "id": "arxiv:2611.23776",
@@ -41346,6 +41523,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-01T20:37:48Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:13Z"
         }
       ],
       "history": [
@@ -41388,9 +41569,13 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:38Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:38Z"
+      "last_updated": "2026-12-03T01:52:11Z"
     },
     "arxiv:2611.28355": {
       "id": "arxiv:2611.28355",
@@ -41470,6 +41655,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-01T20:38:48Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:50:18Z"
         }
       ],
       "history": [
@@ -41496,9 +41685,102 @@
         {
           "event": "merge",
           "at": "2026-12-01T20:40:40Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:12Z"
         }
       ],
-      "last_updated": "2026-12-01T20:40:40Z"
+      "last_updated": "2026-12-03T01:52:12Z"
+    },
+    "arxiv:2612.01675": {
+      "id": "arxiv:2612.01675",
+      "doi": null,
+      "arxiv_id": "2612.01675",
+      "inspire_id": null,
+      "title": "COMPASS: Physics-aware adaptive autonomy for particle accelerator commissioning",
+      "authors": [
+        "Junsheng Wang",
+        "Zhijun Wang",
+        "Xiaolong Chen",
+        "Penghui Shao",
+        "Xunye Cai",
+        "Yuchen Wang",
+        "Chunguang Su",
+        "Xin Wei",
+        "Zhongyi Li",
+        "Xin Qi",
+        "Yuan Tian",
+        "Chao Jin",
+        "Yuan He"
+      ],
+      "abstract": "Continuous commissioning of a large particle accelerator involves multiple tasks with physical dependencies, and execution conditions change with beam and equipment states. We present COMPASS (Cooperative Multi-agent Physics-aware Accelerator Smart System), a commissioning framework that decouples expert operational knowledge, physical observations, specialized tools, and LLM-independent deterministic guardrails. It organizes continuous commissioning through adaptive task planning and performs an independent deterministic check before tool execution. On the AVAS virtual accelerator and the real HIAF superconducting linac, the system completed continuous radio-frequency phase commissioning with per-cavity energy inheritance; the real ten-cavity task took 59 min 58 s without human intervention. Across 360 controlled knowledge-ablation episodes on two open-weight language models, adding operational rules on top of facility-structure knowledge raised task completion from 55.6% and 31.1% to 88.9% and 86.7%, and reduced operator escalations from 42.2% and 51.1% to 11.1% and 6.7%. Paired McNemar tests support the difference (p = 6.1e-5 and 1.6e-6). In fault-injection experiments, no hazardous actions were executed, and the full system stopped and handed off correctly in all 15 persistent no-beam scenarios. In a three-cavity task on the real machine with a beam interruption and an equipment signal fault, the system rechecked the beam state after operator recovery, restored the phase-scan preconditions, and completed the original goal. Task-level safe autonomy depends on both the decision basis supplied by operational-rule knowledge and the LLM-independent deterministic",
+      "date": "2026-12-01",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "preprint",
+      "categories": [
+        {
+          "label": "Operations & Control",
+          "score": 0.4836300015449524
+        },
+        {
+          "label": "Reinforcement Learning & Autonomous Systems",
+          "score": 0.4504929184913635
+        }
+      ],
+      "keywords": [],
+      "arxiv_categories": [
+        "physics.acc-ph",
+        "cs.AI"
+      ],
+      "curated": false,
+      "notes": null,
+      "review": {
+        "decision": "accepted",
+        "stage": "gate",
+        "rule": "auto_accept:acc-ph",
+        "score": null,
+        "model": null,
+        "model_revision": null,
+        "timestamp": "2026-12-03T02:07:46Z"
+      },
+      "links": {
+        "arxiv": "http://arxiv.org/abs/2612.01675v1"
+      },
+      "sources": [
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:44Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:49:54Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:50:12Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-03T01:52:11Z"
+        }
+      ],
+      "history": [
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:11Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:12Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-03T01:52:13Z"
+        }
+      ],
+      "last_updated": "2026-12-03T01:52:13Z"
     }
   }
 }
