@@ -12,13 +12,13 @@
       "2018": 1,
       "2016": 4,
       "2000": 1,
-      "2026": 111
+      "2026": 112
     },
     "per_category": {
       "Tools & Libraries": 63,
-      "Novel Applications": 228,
+      "Novel Applications": 229,
       "Statistics & Trends": 54,
-      "Surrogate Models": 32,
+      "Surrogate Models": 33,
       "By Facility Type": 12,
       "RF Systems": 7,
       "Reinforcement Learning & Autonomous Systems": 36,
@@ -33,7 +33,7 @@
     },
     "per_venue/journal": {
       "Radiation Detection Technology and Methods": 1,
-      "arXiv": 154,
+      "arXiv": 155,
       "SoftwareX": 1,
       "Thesis": 4,
       "Phys.Rev.Accel.Beams": 10,
@@ -92,12 +92,12 @@
       "IRIS Research product catalog (Sapienza University of Rome)": 1
     },
     "per_keyword": {
-      "optimization": 82,
-      "surrogate model": 19,
-      "beam": 175,
+      "optimization": 83,
+      "surrogate model": 20,
+      "beam": 176,
       "reinforcement learning": 33,
-      "diagnostics": 44,
-      "control": 83,
+      "diagnostics": 45,
+      "control": 84,
       "uncertainty quantification": 8,
       "deep learning": 27,
       "anomaly detection": 26,
@@ -188,10 +188,10 @@
       "2026-09": 20,
       "2026-10": 10,
       "2026-11": 13,
-      "2026-12": 2
+      "2026-12": 3
     },
-    "last_updated": "2026-12-07T13:52:13.770378+00:00",
-    "next_update": "2026-12-08T13:52:13.770378+00:00"
+    "last_updated": "2026-12-08T15:11:12.447488+00:00",
+    "next_update": "2026-12-09T15:11:12.447488+00:00"
   },
   "papers": {
     "doi:10.1007/s41605-025-00527-7": {
@@ -1221,11 +1221,11 @@
       "categories": [
         {
           "label": "RF Systems",
-          "score": 0.41304007172584534
+          "score": 0.4130401313304901
         },
         {
           "label": "Novel Applications",
-          "score": 0.39973095059394836
+          "score": 0.399730920791626
         }
       ],
       "keywords": [],
@@ -13199,6 +13199,10 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-07T12:55:37Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-08T14:13:16Z"
         }
       ],
       "history": [
@@ -13293,9 +13297,13 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:37Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:16Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:37Z"
+      "last_updated": "2026-12-08T14:13:16Z"
     },
     "arxiv:2604.19146": {
       "id": "arxiv:2604.19146",
@@ -16079,11 +16087,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4185640215873718
+          "score": 0.41856393218040466
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3407812714576721
+          "score": 0.34078115224838257
         }
       ],
       "keywords": [],
@@ -32834,6 +32842,10 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-07T12:55:37Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-08T14:13:16Z"
         }
       ],
       "history": [
@@ -32993,9 +33005,13 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:37Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:16Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:37Z"
+      "last_updated": "2026-12-08T14:13:16Z"
     },
     "arxiv:2610.17241": {
       "id": "arxiv:2610.17241",
@@ -39505,6 +39521,22 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-07T12:55:07Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:07:40Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:20Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:55Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:12:56Z"
         }
       ],
       "history": [
@@ -39875,9 +39907,25 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:08Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:58Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:08Z"
+      "last_updated": "2026-12-08T14:12:58Z"
     },
     "arxiv:2611.10835": {
       "id": "arxiv:2611.10835",
@@ -40833,6 +40881,18 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-07T12:55:11Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:07:56Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:09Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-08T14:13:01Z"
         }
       ],
       "history": [
@@ -41023,9 +41083,21 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:34Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:13Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:34Z"
+      "last_updated": "2026-12-08T14:13:13Z"
     },
     "arxiv:2611.21902": {
       "id": "arxiv:2611.21902",
@@ -41136,6 +41208,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-07T12:52:23Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:09Z"
         }
       ],
       "history": [
@@ -41198,9 +41274,13 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:07Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:07Z"
+      "last_updated": "2026-12-08T14:12:56Z"
     },
     "arxiv:2611.21011": {
       "id": "arxiv:2611.21011",
@@ -41316,6 +41396,10 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-07T12:55:11Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-08T14:13:01Z"
         }
       ],
       "history": [
@@ -41382,9 +41466,13 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:34Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:13Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:34Z"
+      "last_updated": "2026-12-08T14:13:13Z"
     },
     "arxiv:2611.23625": {
       "id": "arxiv:2611.23625",
@@ -41666,6 +41754,22 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-07T12:55:37Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:07:40Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:09:30Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-08T14:13:01Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-08T14:13:16Z"
         }
       ],
       "history": [
@@ -41896,9 +42000,25 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:37Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:13Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:16Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:37Z"
+      "last_updated": "2026-12-08T14:13:16Z"
     },
     "arxiv:2611.23776": {
       "id": "arxiv:2611.23776",
@@ -42011,6 +42131,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-07T12:52:16Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:02Z"
         }
       ],
       "history": [
@@ -42069,9 +42193,13 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:07Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:07Z"
+      "last_updated": "2026-12-08T14:12:56Z"
     },
     "arxiv:2611.28355": {
       "id": "arxiv:2611.28355",
@@ -42167,6 +42295,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-07T12:53:17Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:11:05Z"
         }
       ],
       "history": [
@@ -42209,9 +42341,13 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:08Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:58Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:08Z"
+      "last_updated": "2026-12-08T14:12:58Z"
     },
     "arxiv:2612.01675": {
       "id": "arxiv:2612.01675",
@@ -42332,6 +42468,22 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-07T12:55:07Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:33Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:43Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:58Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:12:56Z"
         }
       ],
       "history": [
@@ -42394,9 +42546,25 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:08Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:58Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:08Z"
+      "last_updated": "2026-12-08T14:12:58Z"
     },
     "arxiv:2612.04260": {
       "id": "arxiv:2612.04260",
@@ -42463,6 +42631,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-07T12:52:32Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:20Z"
         }
       ],
       "history": [
@@ -42473,9 +42645,94 @@
         {
           "event": "merge",
           "at": "2026-12-07T12:55:07Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
         }
       ],
-      "last_updated": "2026-12-07T12:55:07Z"
+      "last_updated": "2026-12-08T14:12:56Z"
+    },
+    "arxiv:2612.08395": {
+      "id": "arxiv:2612.08395",
+      "doi": null,
+      "arxiv_id": "2612.08395",
+      "inspire_id": "3239050",
+      "title": "Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II",
+      "authors": [
+        "Jessie Dong",
+        "Ryan Wu",
+        "Auralee Edelen",
+        "Mykel Kochenderfer"
+      ],
+      "abstract": "Machine learning surrogates for accelerator beams can be useful for beam optimization, virtual diagnostics, and control in situations where full simulation is too slow. A machine learning surrogate may also produce realistic but inaccurate beams, so operators and controllers need uncertainty bounds with guaranteed coverage. We study two conditional normalizing flow surrogates for the FACET-II high-peak-current, two-bunch beam for plasma wakefield acceleration and find that quantiles of the surrogate samples, reflecting fluctuations in the accelerator simulations, cover the simulations only 8 to 42% of the time where they should cover 90%. We apply split conformal prediction, a nonparametric method providing finite-sample coverage guarantees for any model, to estimate calibrated scalar and multivariate prediction bounds for the surrogate samples. For scalar beam parameters and for a ball in the Gaussian base space of the flow that maps to a region covering 95% of the electrons in 6D phase space, the bounds cover 90% of new settings from the calibration distribution. Because the flow molds the ball to the beam, its median volume is 5 (drive) and 2 (witness) times smaller than the volume of a Gaussian ellipsoid with equivalent coverage. We find the bounds identify surrogate failure in strongly compressed bunches, whose slice peak current the surrogate underestimates. When we calibrate bounds separately for each compression regime, the minimum coverage across all regimes increases to 90% from 61%. The bounds can be applied to longitudinal phase-space plots as well, and we demonstrate that 100 to 200 calibration points are sufficient to obtain a coverage within 5 percentage points of the nominal coverage. The method provides a way to estimate calibrated prediction bounds for a trained surrogate model without retraining, giving operators and controllers prediction intervals they can rely on.",
+      "date": "2026-12-04",
+      "year": 2026,
+      "venue": "arXiv",
+      "status": "published",
+      "categories": [
+        {
+          "label": "Surrogate Models",
+          "score": 0.420550137758255
+        },
+        {
+          "label": "Novel Applications",
+          "score": 0.4159918427467346
+        }
+      ],
+      "keywords": [],
+      "arxiv_categories": [
+        "physics.acc-ph"
+      ],
+      "curated": false,
+      "notes": null,
+      "review": {
+        "decision": "accepted",
+        "stage": "gate",
+        "rule": "auto_accept:acc-ph",
+        "score": null,
+        "model": null,
+        "model_revision": null,
+        "timestamp": "2026-12-08T14:28:38Z"
+      },
+      "links": {
+        "arxiv": "http://arxiv.org/abs/2612.08395v1",
+        "inspire": "https://inspirehep.net/literature/3239050",
+        "openalex": "https://openalex.org/W7247812083"
+      },
+      "sources": [
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:07:40Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2026-12-08T14:10:09Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2026-12-08T14:13:01Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2026-12-08T14:13:16Z"
+        }
+      ],
+      "history": [
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:12:56Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:13Z"
+        },
+        {
+          "event": "merge",
+          "at": "2026-12-08T14:13:16Z"
+        }
+      ],
+      "last_updated": "2026-12-08T14:13:16Z"
     }
   }
 }
