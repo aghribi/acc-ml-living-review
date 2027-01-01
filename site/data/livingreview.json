@@ -191,8 +191,8 @@
       "2026-11": 13,
       "2026-12": 14
     },
-    "last_updated": "2026-12-31T10:46:39.880580+00:00",
-    "next_update": "2027-01-01T10:46:39.880580+00:00"
+    "last_updated": "2027-01-01T12:05:50.495115+00:00",
+    "next_update": "2027-01-02T12:05:50.495115+00:00"
   },
   "papers": {
     "doi:10.1007/s41605-025-00527-7": {
@@ -221,11 +221,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.6059948205947876
+          "score": 0.605994462966919
         },
         {
           "label": "Novel Applications",
-          "score": 0.6051223278045654
+          "score": 0.6051227450370789
         }
       ],
       "keywords": [],
@@ -272,11 +272,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3893250524997711
+          "score": 0.3893251419067383
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.387046754360199
+          "score": 0.3870469033718109
         },
         {
           "label": "Tools & Libraries",
@@ -343,11 +343,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.6174350380897522
+          "score": 0.6174352169036865
         },
         {
           "label": "Novel Applications",
-          "score": 0.5761764645576477
+          "score": 0.5761767625808716
         }
       ],
       "keywords": [],
@@ -461,11 +461,11 @@
       "categories": [
         {
           "label": "Statistics & Trends",
-          "score": 0.3979525566101074
+          "score": 0.39795243740081787
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3838861584663391
+          "score": 0.38388609886169434
         }
       ],
       "keywords": [],
@@ -520,7 +520,7 @@
         },
         {
           "label": "By Facility Type",
-          "score": 0.3301229774951935
+          "score": 0.33012300729751587
         }
       ],
       "keywords": [],
@@ -565,11 +565,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.39594659209251404
+          "score": 0.395946741104126
         },
         {
           "label": "RF Systems",
-          "score": 0.340194433927536
+          "score": 0.34019479155540466
         }
       ],
       "keywords": [],
@@ -616,11 +616,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.6130757927894592
+          "score": 0.6130756139755249
         },
         {
           "label": "Operations & Control",
-          "score": 0.5249068737030029
+          "score": 0.5249066352844238
         }
       ],
       "keywords": [],
@@ -668,15 +668,15 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6252867579460144
+          "score": 0.6252869367599487
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.5687075853347778
+          "score": 0.5687072277069092
         },
         {
           "label": "Reviews",
-          "score": 0.5015705227851868
+          "score": 0.501570463180542
         }
       ],
       "keywords": [],
@@ -732,7 +732,7 @@
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.6577296853065491
+          "score": 0.6577299237251282
         }
       ],
       "keywords": [],
@@ -788,11 +788,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3566967248916626
+          "score": 0.3566969037055969
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.2858358323574066
+          "score": 0.2858356237411499
         }
       ],
       "keywords": [],
@@ -846,7 +846,7 @@
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.4670400321483612
+          "score": 0.46704012155532837
         }
       ],
       "keywords": [],
@@ -912,7 +912,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.5763218998908997
+          "score": 0.5763223171234131
         }
       ],
       "keywords": [],
@@ -970,11 +970,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.3627539277076721
+          "score": 0.36275389790534973
         },
         {
           "label": "Beam Dynamics",
-          "score": 0.3054090738296509
+          "score": 0.3054090142250061
         }
       ],
       "keywords": [],
@@ -1023,11 +1023,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5407218933105469
+          "score": 0.5407219529151917
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.504530131816864
+          "score": 0.5045299530029297
         }
       ],
       "keywords": [],
@@ -1087,11 +1087,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.40865010023117065
+          "score": 0.4086499512195587
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3789798617362976
+          "score": 0.3789796233177185
         }
       ],
       "keywords": [],
@@ -1155,11 +1155,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.33381983637809753
+          "score": 0.3338198661804199
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.32147377729415894
+          "score": 0.32147344946861267
         }
       ],
       "keywords": [],
@@ -1222,11 +1222,11 @@
       "categories": [
         {
           "label": "RF Systems",
-          "score": 0.41303977370262146
+          "score": 0.4130399823188782
         },
         {
           "label": "Novel Applications",
-          "score": 0.3997310996055603
+          "score": 0.3997311592102051
         }
       ],
       "keywords": [],
@@ -1288,11 +1288,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4827340543270111
+          "score": 0.48273390531539917
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.4545426666736603
+          "score": 0.45454245805740356
         }
       ],
       "keywords": [],
@@ -1352,11 +1352,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3825784921646118
+          "score": 0.38257867097854614
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.37146463990211487
+          "score": 0.3714646100997925
         }
       ],
       "keywords": [],
@@ -1411,11 +1411,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5431399345397949
+          "score": 0.5431399941444397
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.4682735800743103
+          "score": 0.468273401260376
         }
       ],
       "keywords": [],
@@ -1475,11 +1475,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4883827269077301
+          "score": 0.48838290572166443
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.4436039328575134
+          "score": 0.4436040222644806
         }
       ],
       "keywords": [],
@@ -1539,11 +1539,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4380066990852356
+          "score": 0.43800681829452515
         },
         {
           "label": "By Facility Type",
-          "score": 0.37726494669914246
+          "score": 0.3772646486759186
         }
       ],
       "keywords": [],
@@ -1601,11 +1601,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5716979503631592
+          "score": 0.5716978907585144
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5022736191749573
+          "score": 0.5022735595703125
         }
       ],
       "keywords": [],
@@ -1654,11 +1654,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.47880470752716064
+          "score": 0.47880494594573975
         },
         {
           "label": "RF Systems",
-          "score": 0.4247671365737915
+          "score": 0.42476701736450195
         }
       ],
       "keywords": [],
@@ -1709,11 +1709,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4736436903476715
+          "score": 0.4736438989639282
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.42420467734336853
+          "score": 0.42420464754104614
         }
       ],
       "keywords": [],
@@ -1762,7 +1762,7 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.5783993601799011
+          "score": 0.5783993005752563
         },
         {
           "label": "Novel Applications",
@@ -1819,11 +1819,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.40528005361557007
+          "score": 0.4052804112434387
         },
         {
           "label": "Data Management",
-          "score": 0.3293154537677765
+          "score": 0.3293156027793884
         }
       ],
       "keywords": [],
@@ -1876,11 +1876,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.46106475591659546
+          "score": 0.46106502413749695
         },
         {
           "label": "Novel Applications",
-          "score": 0.42231351137161255
+          "score": 0.4223138689994812
         }
       ],
       "keywords": [],
@@ -1932,11 +1932,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5398098230361938
+          "score": 0.5398099422454834
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4896242022514343
+          "score": 0.4896240234375
         }
       ],
       "keywords": [],
@@ -1986,11 +1986,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5660104751586914
+          "score": 0.5660104155540466
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5298166871070862
+          "score": 0.529816746711731
         }
       ],
       "keywords": [],
@@ -2062,11 +2062,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.4449159801006317
+          "score": 0.4449162781238556
         },
         {
           "label": "Novel Applications",
-          "score": 0.3959454894065857
+          "score": 0.39594584703445435
         }
       ],
       "keywords": [],
@@ -2122,7 +2122,7 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.48789599537849426
+          "score": 0.48789626359939575
         },
         {
           "label": "Novel Applications",
@@ -2174,11 +2174,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5130079984664917
+          "score": 0.5130078792572021
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.45922785997390747
+          "score": 0.4592275619506836
         }
       ],
       "keywords": [],
@@ -2231,11 +2231,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5447624325752258
+          "score": 0.5447624921798706
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4923655092716217
+          "score": 0.4923652708530426
         }
       ],
       "keywords": [],
@@ -2287,11 +2287,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.39329320192337036
+          "score": 0.39329326152801514
         },
         {
           "label": "Novel Applications",
-          "score": 0.31755176186561584
+          "score": 0.3175518214702606
         }
       ],
       "keywords": [],
@@ -2342,11 +2342,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.518351137638092
+          "score": 0.5183514952659607
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4706268608570099
+          "score": 0.47062695026397705
         }
       ],
       "keywords": [],
@@ -2402,11 +2402,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3475399315357208
+          "score": 0.3475401997566223
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.32824283838272095
+          "score": 0.32824280858039856
         }
       ],
       "keywords": [],
@@ -2465,11 +2465,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5790520906448364
+          "score": 0.579052209854126
         },
         {
           "label": "Optimization & Control",
-          "score": 0.46389779448509216
+          "score": 0.46389806270599365
         }
       ],
       "keywords": [],
@@ -2521,11 +2521,11 @@
       "categories": [
         {
           "label": "Statistics & Trends",
-          "score": 0.41467440128326416
+          "score": 0.4146745204925537
         },
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.4130491316318512
+          "score": 0.4130491614341736
         }
       ],
       "keywords": [],
@@ -2583,11 +2583,11 @@
       "categories": [
         {
           "label": "Beam Dynamics",
-          "score": 0.32236918807029724
+          "score": 0.3223693072795868
         },
         {
           "label": "Surrogate Models",
-          "score": 0.31791117787361145
+          "score": 0.31791114807128906
         }
       ],
       "keywords": [],
@@ -2640,7 +2640,7 @@
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.2609001100063324
+          "score": 0.2609001398086548
         }
       ],
       "keywords": [],
@@ -2690,11 +2690,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5289808511734009
+          "score": 0.5289810299873352
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4380360245704651
+          "score": 0.4380359649658203
         }
       ],
       "keywords": [],
@@ -2746,11 +2746,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4251556694507599
+          "score": 0.42515575885772705
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3750573396682739
+          "score": 0.37505748867988586
         }
       ],
       "keywords": [],
@@ -2801,7 +2801,7 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5739483833312988
+          "score": 0.5739485025405884
         },
         {
           "label": "Novel Applications",
@@ -2859,11 +2859,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.38686561584472656
+          "score": 0.3868652582168579
         },
         {
           "label": "Data Management",
-          "score": 0.37402957677841187
+          "score": 0.3740295171737671
         }
       ],
       "keywords": [],
@@ -2915,11 +2915,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.4193825125694275
+          "score": 0.41938289999961853
         },
         {
           "label": "Novel Applications",
-          "score": 0.3189622461795807
+          "score": 0.31896233558654785
         }
       ],
       "keywords": [],
@@ -2976,11 +2976,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.44837602972984314
+          "score": 0.4483761191368103
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.40080326795578003
+          "score": 0.4008029103279114
         }
       ],
       "keywords": [],
@@ -3028,11 +3028,11 @@
       "categories": [
         {
           "label": "Statistics & Trends",
-          "score": 0.5154443979263306
+          "score": 0.5154441595077515
         },
         {
           "label": "Novel Applications",
-          "score": 0.4970075190067291
+          "score": 0.4970077574253082
         },
         {
           "label": "Reviews",
@@ -3090,7 +3090,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4430716633796692
+          "score": 0.44307172298431396
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
@@ -3144,11 +3144,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4889257848262787
+          "score": 0.4889258146286011
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4669207036495209
+          "score": 0.46692079305648804
         }
       ],
       "keywords": [],
@@ -3199,11 +3199,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.41818782687187195
+          "score": 0.41818809509277344
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3905562460422516
+          "score": 0.3905561566352844
         }
       ],
       "keywords": [],
@@ -3252,11 +3252,11 @@
       "categories": [
         {
           "label": "Beam Dynamics",
-          "score": 0.34180766344070435
+          "score": 0.3418077230453491
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3305308520793915
+          "score": 0.3305310606956482
         }
       ],
       "keywords": [],
@@ -3308,11 +3308,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.523725152015686
+          "score": 0.5237252712249756
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.47268202900886536
+          "score": 0.47268208861351013
         }
       ],
       "keywords": [],
@@ -3362,11 +3362,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5137490034103394
+          "score": 0.5137491226196289
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4303249716758728
+          "score": 0.43032506108283997
         }
       ],
       "keywords": [],
@@ -3419,7 +3419,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5221121907234192
+          "score": 0.5221123695373535
         },
         {
           "label": "Beamline Design & Simulation",
@@ -3473,11 +3473,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.37487149238586426
+          "score": 0.3748716115951538
         },
         {
           "label": "Data Management",
-          "score": 0.36139118671417236
+          "score": 0.36139115691185
         }
       ],
       "keywords": [],
@@ -3529,11 +3529,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5054404139518738
+          "score": 0.5054405331611633
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.38645222783088684
+          "score": 0.38645198941230774
         }
       ],
       "keywords": [],
@@ -3580,11 +3580,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5246322154998779
+          "score": 0.5246321558952332
         },
         {
           "label": "Novel Applications",
-          "score": 0.4918442368507385
+          "score": 0.4918443560600281
         }
       ],
       "keywords": [],
@@ -3634,11 +3634,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.4186554253101349
+          "score": 0.4186553359031677
         },
         {
           "label": "Novel Applications",
-          "score": 0.4161793887615204
+          "score": 0.4161794185638428
         }
       ],
       "keywords": [],
@@ -3690,11 +3690,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.5108563899993896
+          "score": 0.5108564496040344
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5030533075332642
+          "score": 0.5030533671379089
         }
       ],
       "keywords": [],
@@ -3743,11 +3743,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4407102167606354
+          "score": 0.44071048498153687
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3321034014225006
+          "score": 0.3321033716201782
         }
       ],
       "keywords": [],
@@ -3797,11 +3797,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3571295738220215
+          "score": 0.35712993144989014
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.3208552598953247
+          "score": 0.32085534930229187
         }
       ],
       "keywords": [],
@@ -3852,11 +3852,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4323159158229828
+          "score": 0.4323156476020813
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.43146130442619324
+          "score": 0.43146124482154846
         },
         {
           "label": "Surrogate Models",
@@ -3910,11 +3910,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3772347569465637
+          "score": 0.3772348165512085
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.35236576199531555
+          "score": 0.3523656725883484
         }
       ],
       "keywords": [],
@@ -3965,11 +3965,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4260272681713104
+          "score": 0.42602747678756714
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.40018802881240845
+          "score": 0.40018779039382935
         }
       ],
       "keywords": [],
@@ -4019,7 +4019,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.39803797006607056
+          "score": 0.39803826808929443
         },
         {
           "label": "Tools & Libraries",
@@ -4075,11 +4075,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4284849166870117
+          "score": 0.42848509550094604
         },
         {
           "label": "Data Management",
-          "score": 0.3615882396697998
+          "score": 0.3615879416465759
         }
       ],
       "keywords": [],
@@ -4129,11 +4129,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3774597942829132
+          "score": 0.3774595558643341
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3313775658607483
+          "score": 0.33137744665145874
         }
       ],
       "keywords": [],
@@ -4191,11 +4191,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.45042330026626587
+          "score": 0.45042335987091064
         },
         {
           "label": "Beam Diagnostics",
-          "score": 0.3809484839439392
+          "score": 0.3809482455253601
         }
       ],
       "keywords": [],
@@ -4245,11 +4245,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.39793044328689575
+          "score": 0.3979305624961853
         },
         {
           "label": "By Facility Type",
-          "score": 0.3707409203052521
+          "score": 0.3707411289215088
         }
       ],
       "keywords": [],
@@ -4299,11 +4299,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.6074837446212769
+          "score": 0.6074838638305664
         },
         {
           "label": "Novel Applications",
-          "score": 0.4914325773715973
+          "score": 0.4914328455924988
         }
       ],
       "keywords": [],
@@ -4362,11 +4362,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.43641161918640137
+          "score": 0.4364117681980133
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4130822420120239
+          "score": 0.41308218240737915
         }
       ],
       "keywords": [],
@@ -4415,11 +4415,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.42653873562812805
+          "score": 0.42653888463974
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.38038599491119385
+          "score": 0.3803858458995819
         }
       ],
       "keywords": [],
@@ -4475,11 +4475,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5005322694778442
+          "score": 0.5005325078964233
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.45971164107322693
+          "score": 0.4597116708755493
         }
       ],
       "keywords": [],
@@ -4533,11 +4533,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5388547778129578
+          "score": 0.5388550758361816
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.47756075859069824
+          "score": 0.47756078839302063
         }
       ],
       "keywords": [],
@@ -4586,11 +4586,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4750753939151764
+          "score": 0.4750756621360779
         },
         {
           "label": "Surrogate Models",
-          "score": 0.474565714597702
+          "score": 0.4745657444000244
         }
       ],
       "keywords": [],
@@ -4640,11 +4640,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3796296715736389
+          "score": 0.37963002920150757
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3592902719974518
+          "score": 0.35929015278816223
         }
       ],
       "keywords": [],
@@ -4712,7 +4712,7 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.49779975414276123
+          "score": 0.49779993295669556
         },
         {
           "label": "Beam Dynamics",
@@ -4769,11 +4769,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.44616323709487915
+          "score": 0.4461631774902344
         },
         {
           "label": "Novel Applications",
-          "score": 0.4126649796962738
+          "score": 0.4126652479171753
         }
       ],
       "keywords": [],
@@ -4828,11 +4828,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4678310751914978
+          "score": 0.46783125400543213
         },
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.4510580599308014
+          "score": 0.45105838775634766
         }
       ],
       "keywords": [],
@@ -4880,11 +4880,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4791419804096222
+          "score": 0.47914204001426697
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.42778852581977844
+          "score": 0.4277883768081665
         }
       ],
       "keywords": [],
@@ -4935,11 +4935,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5971342325210571
+          "score": 0.5971342921257019
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.554295003414154
+          "score": 0.5542948246002197
         }
       ],
       "keywords": [],
@@ -4995,7 +4995,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.42438405752182007
+          "score": 0.42438429594039917
         }
       ],
       "keywords": [],
@@ -5053,7 +5053,7 @@
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.46414411067962646
+          "score": 0.464144229888916
         },
         {
           "label": "Surrogate Models",
@@ -5110,11 +5110,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.46546995639801025
+          "score": 0.4654701352119446
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4355795681476593
+          "score": 0.4355793297290802
         }
       ],
       "keywords": [],
@@ -5176,7 +5176,7 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5805788040161133
+          "score": 0.5805789232254028
         },
         {
           "label": "Novel Applications",
@@ -5233,7 +5233,7 @@
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.3801875114440918
+          "score": 0.3801875710487366
         }
       ],
       "keywords": [],
@@ -5281,7 +5281,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.49265703558921814
+          "score": 0.49265700578689575
         },
         {
           "label": "Beamline Design & Simulation",
@@ -5334,11 +5334,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6150770783424377
+          "score": 0.6150771379470825
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.5531419515609741
+          "score": 0.553141713142395
         }
       ],
       "keywords": [],
@@ -5389,11 +5389,11 @@
       "categories": [
         {
           "label": "Optimization & Control",
-          "score": 0.4369151294231415
+          "score": 0.43691515922546387
         },
         {
           "label": "Novel Applications",
-          "score": 0.3115764856338501
+          "score": 0.3115765452384949
         }
       ],
       "keywords": [],
@@ -5445,11 +5445,11 @@
       "categories": [
         {
           "label": "Optimization & Control",
-          "score": 0.40274038910865784
+          "score": 0.4027400314807892
         },
         {
           "label": "RF Systems",
-          "score": 0.36942195892333984
+          "score": 0.36942222714424133
         }
       ],
       "keywords": [],
@@ -5499,11 +5499,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.41138872504234314
+          "score": 0.4113885760307312
         },
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.3815769553184509
+          "score": 0.3815770745277405
         }
       ],
       "keywords": [],
@@ -5554,11 +5554,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5306965708732605
+          "score": 0.5306965112686157
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.46116402745246887
+          "score": 0.4611639678478241
         }
       ],
       "keywords": [],
@@ -5609,11 +5609,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.4225771427154541
+          "score": 0.42257723212242126
         },
         {
           "label": "Novel Applications",
-          "score": 0.422099232673645
+          "score": 0.4220990538597107
         }
       ],
       "keywords": [],
@@ -5665,11 +5665,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5389984250068665
+          "score": 0.5389986634254456
         },
         {
           "label": "Operations & Control",
-          "score": 0.5380999445915222
+          "score": 0.538100004196167
         }
       ],
       "keywords": [],
@@ -5724,11 +5724,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.48680946230888367
+          "score": 0.4868096709251404
         },
         {
           "label": "Novel Applications",
-          "score": 0.44750508666038513
+          "score": 0.4475051760673523
         }
       ],
       "keywords": [],
@@ -5788,11 +5788,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5323718190193176
+          "score": 0.5323719382286072
         },
         {
           "label": "Data Management",
-          "score": 0.513191819190979
+          "score": 0.5131916999816895
         }
       ],
       "keywords": [],
@@ -5841,11 +5841,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5820248126983643
+          "score": 0.582025408744812
         },
         {
           "label": "Novel Applications",
-          "score": 0.5145211815834045
+          "score": 0.514521062374115
         }
       ],
       "keywords": [],
@@ -5897,11 +5897,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.6524985432624817
+          "score": 0.6524986624717712
         },
         {
           "label": "Novel Applications",
-          "score": 0.5227476358413696
+          "score": 0.5227474570274353
         }
       ],
       "keywords": [],
@@ -5951,11 +5951,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.43031033873558044
+          "score": 0.43031007051467896
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3919861614704132
+          "score": 0.39198607206344604
         }
       ],
       "keywords": [],
@@ -6029,11 +6029,11 @@
       "categories": [
         {
           "label": "Statistics & Trends",
-          "score": 0.5016592144966125
+          "score": 0.5016589760780334
         },
         {
           "label": "Novel Applications",
-          "score": 0.49802327156066895
+          "score": 0.49802345037460327
         }
       ],
       "keywords": [],
@@ -6085,11 +6085,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.4207967519760132
+          "score": 0.42079681158065796
         },
         {
           "label": "Novel Applications",
-          "score": 0.4168873429298401
+          "score": 0.41688764095306396
         }
       ],
       "keywords": [],
@@ -6139,11 +6139,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.40469300746917725
+          "score": 0.404692679643631
         },
         {
           "label": "Novel Applications",
-          "score": 0.37684112787246704
+          "score": 0.37684130668640137
         }
       ],
       "keywords": [],
@@ -6195,11 +6195,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5152860879898071
+          "score": 0.5152862668037415
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.5101945400238037
+          "score": 0.5101946592330933
         }
       ],
       "keywords": [],
@@ -6248,11 +6248,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.4429498016834259
+          "score": 0.4429498314857483
         },
         {
           "label": "Beam Dynamics",
-          "score": 0.3545877933502197
+          "score": 0.3545876145362854
         }
       ],
       "keywords": [],
@@ -6302,11 +6302,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.5310837626457214
+          "score": 0.5310839414596558
         },
         {
           "label": "Novel Applications",
-          "score": 0.5003534555435181
+          "score": 0.5003535151481628
         }
       ],
       "keywords": [],
@@ -6360,11 +6360,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.45169320702552795
+          "score": 0.4516933858394623
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3375988304615021
+          "score": 0.33759862184524536
         }
       ],
       "keywords": [],
@@ -6429,11 +6429,11 @@
       "categories": [
         {
           "label": "RF Systems",
-          "score": 0.4979715645313263
+          "score": 0.49797165393829346
         },
         {
           "label": "Novel Applications",
-          "score": 0.36412376165390015
+          "score": 0.3641238510608673
         }
       ],
       "keywords": [],
@@ -6483,11 +6483,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.35912665724754333
+          "score": 0.35912659764289856
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3154575824737549
+          "score": 0.3154572546482086
         }
       ],
       "keywords": [],
@@ -6576,11 +6576,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3031978905200958
+          "score": 0.30319786071777344
         },
         {
           "label": "By Facility Type",
-          "score": 0.2967974543571472
+          "score": 0.29679739475250244
         }
       ],
       "keywords": [],
@@ -6634,11 +6634,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.4307304322719574
+          "score": 0.4307303726673126
         },
         {
           "label": "Novel Applications",
-          "score": 0.3227369785308838
+          "score": 0.32273709774017334
         }
       ],
       "keywords": [],
@@ -6691,11 +6691,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3443361520767212
+          "score": 0.34433621168136597
         },
         {
           "label": "Data Management",
-          "score": 0.2964004576206207
+          "score": 0.2964002788066864
         },
         {
           "label": "Surrogate Models",
@@ -6754,11 +6754,11 @@
       "categories": [
         {
           "label": "Optimization & Control",
-          "score": 0.46193942427635193
+          "score": 0.4619396924972534
         },
         {
           "label": "Operations & Control",
-          "score": 0.4233788549900055
+          "score": 0.42337894439697266
         }
       ],
       "keywords": [],
@@ -6810,11 +6810,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.43365544080734253
+          "score": 0.43365535140037537
         },
         {
           "label": "Novel Applications",
-          "score": 0.36913663148880005
+          "score": 0.3691367506980896
         }
       ],
       "keywords": [],
@@ -6873,11 +6873,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.4214935600757599
+          "score": 0.4214934706687927
         },
         {
           "label": "Novel Applications",
-          "score": 0.34556666016578674
+          "score": 0.3455667495727539
         }
       ],
       "keywords": [],
@@ -6931,11 +6931,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.39880117774009705
+          "score": 0.3988014757633209
         },
         {
           "label": "Novel Applications",
-          "score": 0.3775923550128937
+          "score": 0.37759268283843994
         }
       ],
       "keywords": [],
@@ -6990,11 +6990,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.45523181557655334
+          "score": 0.45523229241371155
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.4172687232494354
+          "score": 0.4172685742378235
         }
       ],
       "keywords": [],
@@ -7055,11 +7055,11 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.44447028636932373
+          "score": 0.44447046518325806
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.39732101559638977
+          "score": 0.3973211646080017
         },
         {
           "label": "Tools & Libraries",
@@ -7112,11 +7112,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.440072625875473
+          "score": 0.44007259607315063
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.4000393748283386
+          "score": 0.4000392556190491
         }
       ],
       "keywords": [],
@@ -7165,11 +7165,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5018215775489807
+          "score": 0.501821756362915
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.44352152943611145
+          "score": 0.44352155923843384
         }
       ],
       "keywords": [],
@@ -7216,11 +7216,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.326816588640213
+          "score": 0.32681649923324585
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.25174733996391296
+          "score": 0.2517473101615906
         }
       ],
       "keywords": [],
@@ -7272,7 +7272,7 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5689212083816528
+          "score": 0.5689212679862976
         },
         {
           "label": "Novel Applications",
@@ -7326,11 +7326,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5298720598220825
+          "score": 0.5298723578453064
         },
         {
           "label": "Data Management",
-          "score": 0.5248307585716248
+          "score": 0.5248305797576904
         }
       ],
       "keywords": [],
@@ -7382,11 +7382,11 @@
       "categories": [
         {
           "label": "Optimization & Control",
-          "score": 0.36318251490592957
+          "score": 0.36318260431289673
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.354033887386322
+          "score": 0.3540340065956116
         }
       ],
       "keywords": [],
@@ -7440,11 +7440,11 @@
       "categories": [
         {
           "label": "By Facility Type",
-          "score": 0.288144052028656
+          "score": 0.2881441116333008
         },
         {
           "label": "Surrogate Models",
-          "score": 0.2641884684562683
+          "score": 0.264188677072525
         }
       ],
       "keywords": [],
@@ -7491,11 +7491,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.382502019405365
+          "score": 0.3825021982192993
         },
         {
           "label": "Beam Dynamics",
-          "score": 0.3662260174751282
+          "score": 0.36622607707977295
         }
       ],
       "keywords": [],
@@ -7546,11 +7546,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.3924563229084015
+          "score": 0.39245596528053284
         },
         {
           "label": "Novel Applications",
-          "score": 0.304350346326828
+          "score": 0.3043503761291504
         }
       ],
       "keywords": [],
@@ -7606,7 +7606,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6841278076171875
+          "score": 0.6841275691986084
         },
         {
           "label": "Tools & Libraries",
@@ -7666,7 +7666,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3511955440044403
+          "score": 0.35119563341140747
         },
         {
           "label": "Statistics & Trends",
@@ -7720,11 +7720,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.45820197463035583
+          "score": 0.4582022428512573
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4362304210662842
+          "score": 0.43623045086860657
         }
       ],
       "keywords": [],
@@ -7770,11 +7770,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.43442511558532715
+          "score": 0.43442508578300476
         },
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.41883817315101624
+          "score": 0.4188379645347595
         },
         {
           "label": "Tools & Libraries",
@@ -7824,11 +7824,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6263312697410583
+          "score": 0.6263314485549927
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.5727264881134033
+          "score": 0.572726309299469
         }
       ],
       "keywords": [],
@@ -7879,11 +7879,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4935792088508606
+          "score": 0.4935794770717621
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.40893128514289856
+          "score": 0.40893125534057617
         }
       ],
       "keywords": [],
@@ -7929,11 +7929,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.7028096318244934
+          "score": 0.7028100490570068
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.6044586896896362
+          "score": 0.6044584512710571
         }
       ],
       "keywords": [],
@@ -7983,7 +7983,7 @@
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.36416178941726685
+          "score": 0.36416172981262207
         }
       ],
       "keywords": [],
@@ -8030,11 +8030,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.47247758507728577
+          "score": 0.4724777340888977
         },
         {
           "label": "Novel Applications",
-          "score": 0.37428173422813416
+          "score": 0.3742819130420685
         }
       ],
       "keywords": [],
@@ -8081,7 +8081,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.382493257522583
+          "score": 0.38249337673187256
         },
         {
           "label": "Beam Dynamics",
@@ -8198,11 +8198,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5840193629264832
+          "score": 0.5840197205543518
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.5551002621650696
+          "score": 0.5551003813743591
         }
       ],
       "keywords": [],
@@ -8248,11 +8248,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5255563259124756
+          "score": 0.5255565047264099
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.45192214846611023
+          "score": 0.4519219696521759
         }
       ],
       "keywords": [],
@@ -8302,11 +8302,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5981403589248657
+          "score": 0.5981404781341553
         },
         {
           "label": "Novel Applications",
-          "score": 0.5890806317329407
+          "score": 0.5890807509422302
         }
       ],
       "keywords": [],
@@ -8368,11 +8368,11 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.5327500104904175
+          "score": 0.5327498912811279
         },
         {
           "label": "Operations & Control",
-          "score": 0.5296406745910645
+          "score": 0.5296403765678406
         }
       ],
       "keywords": [],
@@ -8428,11 +8428,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.47767525911331177
+          "score": 0.4776753783226013
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.4597344398498535
+          "score": 0.45973461866378784
         },
         {
           "label": "Surrogate Models",
@@ -8506,7 +8506,7 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5825574398040771
+          "score": 0.5825576782226562
         },
         {
           "label": "Novel Applications",
@@ -8561,11 +8561,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4473470449447632
+          "score": 0.44734692573547363
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.43561506271362305
+          "score": 0.43561509251594543
         }
       ],
       "keywords": [],
@@ -8614,11 +8614,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.41779187321662903
+          "score": 0.41779178380966187
         },
         {
           "label": "Novel Applications",
-          "score": 0.41205063462257385
+          "score": 0.4120507836341858
         }
       ],
       "keywords": [],
@@ -8669,11 +8669,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.5848295092582703
+          "score": 0.5848296880722046
         },
         {
           "label": "Novel Applications",
-          "score": 0.5527624487876892
+          "score": 0.5527627468109131
         }
       ],
       "keywords": [],
@@ -8719,11 +8719,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5792195796966553
+          "score": 0.5792196989059448
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.5429959297180176
+          "score": 0.5429960489273071
         }
       ],
       "keywords": [],
@@ -8776,11 +8776,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.6699130535125732
+          "score": 0.6699135303497314
         },
         {
           "label": "Novel Applications",
-          "score": 0.5579544901847839
+          "score": 0.5579546093940735
         }
       ],
       "keywords": [],
@@ -8826,11 +8826,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5237216353416443
+          "score": 0.5237219333648682
         },
         {
           "label": "Surrogate Models",
-          "score": 0.4918205738067627
+          "score": 0.4918206036090851
         }
       ],
       "keywords": [],
@@ -8881,11 +8881,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5058298110961914
+          "score": 0.5058296918869019
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5018988847732544
+          "score": 0.5018988251686096
         }
       ],
       "keywords": [],
@@ -8932,11 +8932,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4523088037967682
+          "score": 0.4523089528083801
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3996777832508087
+          "score": 0.3996780514717102
         }
       ],
       "keywords": [],
@@ -8986,15 +8986,15 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5697505474090576
+          "score": 0.5697509050369263
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5686944127082825
+          "score": 0.5686947107315063
         },
         {
           "label": "Surrogate Models",
-          "score": 0.5673973560333252
+          "score": 0.56739741563797
         }
       ],
       "keywords": [],
@@ -9044,11 +9044,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.497647762298584
+          "score": 0.49764782190322876
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.4780377745628357
+          "score": 0.4780374765396118
         }
       ],
       "keywords": [],
@@ -9116,7 +9116,7 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5317566394805908
+          "score": 0.5317567586898804
         },
         {
           "label": "Surrogate Models",
@@ -9183,11 +9183,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.42191049456596375
+          "score": 0.42191052436828613
         },
         {
           "label": "Novel Applications",
-          "score": 0.3452337384223938
+          "score": 0.3452339172363281
         }
       ],
       "keywords": [],
@@ -9234,15 +9234,15 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.5307097434997559
+          "score": 0.5307095646858215
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.5242548584938049
+          "score": 0.5242547988891602
         },
         {
           "label": "Reviews",
-          "score": 0.5083815455436707
+          "score": 0.5083816051483154
         }
       ],
       "keywords": [],
@@ -9301,11 +9301,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.49911943078041077
+          "score": 0.49911922216415405
         },
         {
           "label": "Novel Applications",
-          "score": 0.4953473210334778
+          "score": 0.49534744024276733
         },
         {
           "label": "Tools & Libraries",
@@ -9369,11 +9369,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.6057683825492859
+          "score": 0.6057682633399963
         },
         {
           "label": "Novel Applications",
-          "score": 0.5601048469543457
+          "score": 0.5601047277450562
         }
       ],
       "keywords": [],
@@ -9451,11 +9451,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4869307279586792
+          "score": 0.48693087697029114
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.443716436624527
+          "score": 0.4437161684036255
         }
       ],
       "keywords": [],
@@ -9520,11 +9520,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5303910374641418
+          "score": 0.5303908586502075
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.46160638332366943
+          "score": 0.46160632371902466
         }
       ],
       "keywords": [],
@@ -9575,7 +9575,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6319058537483215
+          "score": 0.6319059133529663
         },
         {
           "label": "Data Management",
@@ -9630,11 +9630,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.47488221526145935
+          "score": 0.47488266229629517
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.4513549208641052
+          "score": 0.4513547122478485
         }
       ],
       "keywords": [],
@@ -9691,11 +9691,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4541357159614563
+          "score": 0.4541357755661011
         },
         {
           "label": "Data Management",
-          "score": 0.42362141609191895
+          "score": 0.42362144589424133
         }
       ],
       "keywords": [],
@@ -9754,11 +9754,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4056541621685028
+          "score": 0.4056544303894043
         },
         {
           "label": "RF Systems",
-          "score": 0.39761126041412354
+          "score": 0.39761146903038025
         }
       ],
       "keywords": [],
@@ -9811,11 +9811,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.3972548544406891
+          "score": 0.3972547650337219
         },
         {
           "label": "Novel Applications",
-          "score": 0.39387407898902893
+          "score": 0.39387422800064087
         }
       ],
       "keywords": [],
@@ -9870,11 +9870,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.4649510383605957
+          "score": 0.46495091915130615
         },
         {
           "label": "Data Management",
-          "score": 0.4546555280685425
+          "score": 0.45465558767318726
         }
       ],
       "keywords": [],
@@ -9930,11 +9930,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.37618109583854675
+          "score": 0.37618130445480347
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.31789010763168335
+          "score": 0.3178899884223938
         }
       ],
       "keywords": [],
@@ -10002,11 +10002,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3726847767829895
+          "score": 0.37268495559692383
         },
         {
           "label": "Optimization & Control",
-          "score": 0.36111947894096375
+          "score": 0.36111927032470703
         }
       ],
       "keywords": [],
@@ -10073,11 +10073,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5587201118469238
+          "score": 0.5587201714515686
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5314570665359497
+          "score": 0.5314570069313049
         }
       ],
       "keywords": [],
@@ -10149,11 +10149,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.5928908586502075
+          "score": 0.5928906202316284
         },
         {
           "label": "Novel Applications",
-          "score": 0.5453624725341797
+          "score": 0.5453625917434692
         }
       ],
       "keywords": [],
@@ -10208,7 +10208,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.35739997029304504
+          "score": 0.35740020871162415
         },
         {
           "label": "Statistics & Trends",
@@ -10268,11 +10268,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4600822925567627
+          "score": 0.46008241176605225
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.45866742730140686
+          "score": 0.4586677551269531
         },
         {
           "label": "Surrogate Models",
@@ -10334,11 +10334,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.31978079676628113
+          "score": 0.3197808563709259
         },
         {
           "label": "Beam Dynamics",
-          "score": 0.27056649327278137
+          "score": 0.2705666422843933
         }
       ],
       "keywords": [],
@@ -10402,7 +10402,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.4961726665496826
+          "score": 0.4961727559566498
         }
       ],
       "keywords": [],
@@ -10456,7 +10456,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.38585183024406433
+          "score": 0.38585174083709717
         }
       ],
       "keywords": [],
@@ -10507,11 +10507,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5344231724739075
+          "score": 0.5344231128692627
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.5010966658592224
+          "score": 0.5010966062545776
         }
       ],
       "keywords": [],
@@ -10561,11 +10561,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5532278418540955
+          "score": 0.5532279014587402
         },
         {
           "label": "Novel Applications",
-          "score": 0.5375087857246399
+          "score": 0.5375093817710876
         }
       ],
       "keywords": [],
@@ -10616,11 +10616,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5001621246337891
+          "score": 0.5001624226570129
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.44664278626441956
+          "score": 0.44664257764816284
         }
       ],
       "keywords": [],
@@ -10668,11 +10668,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4271663427352905
+          "score": 0.4271664023399353
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3554159104824066
+          "score": 0.3554157614707947
         }
       ],
       "keywords": [],
@@ -10731,11 +10731,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3345003128051758
+          "score": 0.33450043201446533
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.32828694581985474
+          "score": 0.3282869756221771
         },
         {
           "label": "Tools & Libraries",
@@ -10790,11 +10790,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3850896954536438
+          "score": 0.3850897550582886
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3615174889564514
+          "score": 0.36151742935180664
         }
       ],
       "keywords": [],
@@ -10843,11 +10843,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.4592657685279846
+          "score": 0.45926594734191895
         },
         {
           "label": "Novel Applications",
-          "score": 0.3697160482406616
+          "score": 0.3697163462638855
         }
       ],
       "keywords": [],
@@ -10894,7 +10894,7 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.5217157602310181
+          "score": 0.5217159986495972
         },
         {
           "label": "Beam Diagnostics",
@@ -10947,11 +10947,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.44678768515586853
+          "score": 0.4467877745628357
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.42556247115135193
+          "score": 0.42556241154670715
         }
       ],
       "keywords": [],
@@ -11000,11 +11000,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.41541656851768494
+          "score": 0.4154167175292969
         },
         {
           "label": "By Facility Type",
-          "score": 0.3712008595466614
+          "score": 0.3712007999420166
         }
       ],
       "keywords": [],
@@ -11051,11 +11051,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5541279911994934
+          "score": 0.5541280508041382
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.49014192819595337
+          "score": 0.49014174938201904
         }
       ],
       "keywords": [],
@@ -11105,11 +11105,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.5678227543830872
+          "score": 0.5678226947784424
         },
         {
           "label": "Novel Applications",
-          "score": 0.43344730138778687
+          "score": 0.43344753980636597
         }
       ],
       "keywords": [],
@@ -11811,11 +11811,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.47670695185661316
+          "score": 0.47670692205429077
         },
         {
           "label": "Novel Applications",
-          "score": 0.4369666576385498
+          "score": 0.43696659803390503
         }
       ],
       "keywords": [],
@@ -11876,11 +11876,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.460275799036026
+          "score": 0.46027588844299316
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.45988601446151733
+          "score": 0.459885835647583
         }
       ],
       "keywords": [],
@@ -11930,11 +11930,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3582141101360321
+          "score": 0.3582143187522888
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.3088628351688385
+          "score": 0.3088630437850952
         }
       ],
       "keywords": [],
@@ -11982,11 +11982,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.473225861787796
+          "score": 0.47322601079940796
         },
         {
           "label": "Beam Diagnostics",
-          "score": 0.4307439625263214
+          "score": 0.4307438135147095
         }
       ],
       "keywords": [],
@@ -12041,11 +12041,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4549839496612549
+          "score": 0.45498400926589966
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4369368553161621
+          "score": 0.43693703413009644
         }
       ],
       "keywords": [],
@@ -12091,11 +12091,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.3694513440132141
+          "score": 0.36945152282714844
         },
         {
           "label": "Novel Applications",
-          "score": 0.3030102849006653
+          "score": 0.30301034450531006
         }
       ],
       "keywords": [],
@@ -12152,11 +12152,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5343611836433411
+          "score": 0.5343613624572754
         },
         {
           "label": "Data Management",
-          "score": 0.5171260833740234
+          "score": 0.5171262621879578
         }
       ],
       "keywords": [],
@@ -12208,11 +12208,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.42970314621925354
+          "score": 0.429703027009964
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.36756330728530884
+          "score": 0.3675632178783417
         }
       ],
       "keywords": [],
@@ -12277,11 +12277,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5436379909515381
+          "score": 0.5436381697654724
         },
         {
           "label": "Data Management",
-          "score": 0.4950610101222992
+          "score": 0.4950609803199768
         }
       ],
       "keywords": [],
@@ -12345,11 +12345,11 @@
       "categories": [
         {
           "label": "Operations & Control",
-          "score": 0.4699874520301819
+          "score": 0.46998751163482666
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.4419281780719757
+          "score": 0.44192832708358765
         }
       ],
       "keywords": [],
@@ -12405,11 +12405,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.527179479598999
+          "score": 0.5271795988082886
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5167224407196045
+          "score": 0.5167222023010254
         }
       ],
       "keywords": [],
@@ -12471,11 +12471,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6253109574317932
+          "score": 0.6253110766410828
         },
         {
           "label": "Data Management",
-          "score": 0.5941317081451416
+          "score": 0.5941318273544312
         }
       ],
       "keywords": [],
@@ -12523,11 +12523,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.4387698769569397
+          "score": 0.4387698173522949
         },
         {
           "label": "Novel Applications",
-          "score": 0.43349573016166687
+          "score": 0.4334959089756012
         }
       ],
       "keywords": [],
@@ -12612,11 +12612,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5345386266708374
+          "score": 0.5345386862754822
         },
         {
           "label": "Data Management",
-          "score": 0.47031542658805847
+          "score": 0.47031548619270325
         }
       ],
       "keywords": [],
@@ -12903,11 +12903,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.627544641494751
+          "score": 0.6275448203086853
         },
         {
           "label": "Novel Applications",
-          "score": 0.5738276243209839
+          "score": 0.5738276839256287
         }
       ],
       "keywords": [],
@@ -12964,7 +12964,7 @@
         },
         {
           "label": "Data Management",
-          "score": 0.393338680267334
+          "score": 0.39333873987197876
         }
       ],
       "keywords": [],
@@ -13011,11 +13011,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.3430853486061096
+          "score": 0.34308528900146484
         },
         {
           "label": "Novel Applications",
-          "score": 0.33274421095848083
+          "score": 0.33274438977241516
         }
       ],
       "keywords": [],
@@ -13077,11 +13077,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.6724467873573303
+          "score": 0.6724468469619751
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.5790538191795349
+          "score": 0.5790537595748901
         }
       ],
       "keywords": [],
@@ -13339,7 +13339,7 @@
         },
         {
           "label": "Operations & Control",
-          "score": 0.4360373020172119
+          "score": 0.4360370635986328
         }
       ],
       "keywords": [],
@@ -13399,11 +13399,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3454943597316742
+          "score": 0.34549447894096375
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.30919018387794495
+          "score": 0.309190034866333
         }
       ],
       "keywords": [],
@@ -13458,11 +13458,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3606302738189697
+          "score": 0.3606300354003906
         },
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.36058756709098816
+          "score": 0.3605877757072449
         },
         {
           "label": "Surrogate Models",
@@ -13514,11 +13514,11 @@
       "categories": [
         {
           "label": "Statistics & Trends",
-          "score": 0.35769909620285034
+          "score": 0.3576991558074951
         },
         {
           "label": "Novel Applications",
-          "score": 0.34961503744125366
+          "score": 0.3496151268482208
         }
       ],
       "keywords": [],
@@ -13570,11 +13570,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3952478766441345
+          "score": 0.3952479064464569
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.3721499443054199
+          "score": 0.37214985489845276
         }
       ],
       "keywords": [],
@@ -13628,7 +13628,7 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.32349029183387756
+          "score": 0.32349032163619995
         }
       ],
       "keywords": [],
@@ -13685,11 +13685,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.33426645398139954
+          "score": 0.3342664837837219
         },
         {
           "label": "Surrogate Models",
-          "score": 0.2975430488586426
+          "score": 0.2975429594516754
         }
       ],
       "keywords": [],
@@ -13737,11 +13737,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3910931646823883
+          "score": 0.39109304547309875
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.36043357849121094
+          "score": 0.3604337275028229
         },
         {
           "label": "Tools & Libraries",
@@ -13866,7 +13866,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3391944468021393
+          "score": 0.33919471502304077
         },
         {
           "label": "Surrogate Models",
@@ -14528,11 +14528,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4620116055011749
+          "score": 0.46201184391975403
         },
         {
           "label": "Optimization & Control",
-          "score": 0.41160574555397034
+          "score": 0.4116055965423584
         }
       ],
       "keywords": [],
@@ -14647,11 +14647,11 @@
       "categories": [
         {
           "label": "By Facility Type",
-          "score": 0.5315803289413452
+          "score": 0.5315808057785034
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.504568338394165
+          "score": 0.5045682787895203
         }
       ],
       "keywords": [],
@@ -15316,11 +15316,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.32220834493637085
+          "score": 0.3222084641456604
         },
         {
           "label": "Novel Applications",
-          "score": 0.30089837312698364
+          "score": 0.30089858174324036
         }
       ],
       "keywords": [],
@@ -15818,11 +15818,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4521719217300415
+          "score": 0.4521719813346863
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.40457212924957275
+          "score": 0.4045717418193817
         }
       ],
       "keywords": [],
@@ -16096,11 +16096,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4185642600059509
+          "score": 0.4185640215873718
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.34078142046928406
+          "score": 0.34078121185302734
         }
       ],
       "keywords": [],
@@ -16389,11 +16389,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.27707263827323914
+          "score": 0.2770724892616272
         },
         {
           "label": "Data Management",
-          "score": 0.2574678361415863
+          "score": 0.2574678063392639
         }
       ],
       "keywords": [],
@@ -17157,11 +17157,11 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.38348743319511414
+          "score": 0.38348740339279175
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3662812411785126
+          "score": 0.3662812113761902
         }
       ],
       "keywords": [],
@@ -17636,11 +17636,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.4546738564968109
+          "score": 0.4546741247177124
         },
         {
           "label": "Novel Applications",
-          "score": 0.41949203610420227
+          "score": 0.4194921851158142
         }
       ],
       "keywords": [],
@@ -18645,7 +18645,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.3988925516605377
+          "score": 0.39889273047447205
         }
       ],
       "keywords": [],
@@ -18917,11 +18917,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4444929361343384
+          "score": 0.4444933235645294
         },
         {
           "label": "Data Management",
-          "score": 0.3840644061565399
+          "score": 0.38406431674957275
         }
       ],
       "keywords": [],
@@ -19194,11 +19194,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.39591529965400696
+          "score": 0.3959153890609741
         },
         {
           "label": "Novel Applications",
-          "score": 0.3812730610370636
+          "score": 0.3812730312347412
         }
       ],
       "keywords": [],
@@ -20166,11 +20166,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5157087445259094
+          "score": 0.5157089233398438
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.4805087745189667
+          "score": 0.4805086553096771
         }
       ],
       "keywords": [],
@@ -20646,7 +20646,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5130427479743958
+          "score": 0.5130431056022644
         },
         {
           "label": "Tools & Libraries",
@@ -21734,7 +21734,7 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.3102395236492157
+          "score": 0.31023967266082764
         }
       ],
       "keywords": [],
@@ -22206,7 +22206,7 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.3794604241847992
+          "score": 0.37946075201034546
         },
         {
           "label": "By Facility Type",
@@ -22457,11 +22457,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.3288235068321228
+          "score": 0.32882362604141235
         },
         {
           "label": "Surrogate Models",
-          "score": 0.3209475576877594
+          "score": 0.3209476172924042
         }
       ],
       "keywords": [],
@@ -22709,7 +22709,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.3958558738231659
+          "score": 0.3958561420440674
         }
       ],
       "keywords": [],
@@ -22987,11 +22987,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4371381998062134
+          "score": 0.4371384084224701
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.39426353573799133
+          "score": 0.39426350593566895
         }
       ],
       "keywords": [],
@@ -23248,11 +23248,11 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.4068475067615509
+          "score": 0.4068475663661957
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3492131233215332
+          "score": 0.34921324253082275
         }
       ],
       "keywords": [],
@@ -23526,7 +23526,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.31101351976394653
+          "score": 0.31101346015930176
         }
       ],
       "keywords": [],
@@ -23802,11 +23802,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.43031325936317444
+          "score": 0.4303129315376282
         },
         {
           "label": "Novel Applications",
-          "score": 0.37005823850631714
+          "score": 0.3700583577156067
         }
       ],
       "keywords": [],
@@ -23999,11 +23999,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.5243145227432251
+          "score": 0.5243146419525146
         },
         {
           "label": "By Facility Type",
-          "score": 0.393566757440567
+          "score": 0.39356687664985657
         }
       ],
       "keywords": [],
@@ -24713,11 +24713,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4759962260723114
+          "score": 0.47599631547927856
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.45061084628105164
+          "score": 0.4506106972694397
         },
         {
           "label": "Surrogate Models",
@@ -24998,11 +24998,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.359515905380249
+          "score": 0.35951605439186096
         },
         {
           "label": "Beam Diagnostics",
-          "score": 0.35918503999710083
+          "score": 0.35918498039245605
         }
       ],
       "keywords": [],
@@ -25213,11 +25213,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.4674569368362427
+          "score": 0.46745699644088745
         },
         {
           "label": "Novel Applications",
-          "score": 0.3998000919818878
+          "score": 0.39980006217956543
         }
       ],
       "keywords": [],
@@ -25646,11 +25646,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.39185217022895813
+          "score": 0.3918524980545044
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.38847097754478455
+          "score": 0.3884711265563965
         }
       ],
       "keywords": [],
@@ -25702,11 +25702,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.42013582587242126
+          "score": 0.42013615369796753
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3966236412525177
+          "score": 0.39662379026412964
         }
       ],
       "keywords": [],
@@ -27255,11 +27255,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.37046560645103455
+          "score": 0.3704655170440674
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.2765226364135742
+          "score": 0.2765224277973175
         }
       ],
       "keywords": [],
@@ -27502,11 +27502,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.5132379531860352
+          "score": 0.513238251209259
         },
         {
           "label": "Novel Applications",
-          "score": 0.416059285402298
+          "score": 0.41605961322784424
         },
         {
           "label": "Tools & Libraries",
@@ -27714,11 +27714,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.38286277651786804
+          "score": 0.38286298513412476
         },
         {
           "label": "Operations & Control",
-          "score": 0.38214701414108276
+          "score": 0.38214707374572754
         }
       ],
       "keywords": [],
@@ -27968,11 +27968,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4996628165245056
+          "score": 0.49966293573379517
         },
         {
           "label": "Data Management",
-          "score": 0.44076308608055115
+          "score": 0.4407629370689392
         }
       ],
       "keywords": [],
@@ -28132,7 +28132,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6484948992729187
+          "score": 0.6484949588775635
         },
         {
           "label": "Tools & Libraries",
@@ -28389,7 +28389,7 @@
         },
         {
           "label": "Data Management",
-          "score": 0.3731369078159332
+          "score": 0.3731367588043213
         }
       ],
       "keywords": [],
@@ -28534,11 +28534,11 @@
       "categories": [
         {
           "label": "Optimization & Control",
-          "score": 0.3030014932155609
+          "score": 0.3030014634132385
         },
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.2880508005619049
+          "score": 0.28805071115493774
         }
       ],
       "keywords": [],
@@ -28595,7 +28595,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.32862982153892517
+          "score": 0.3286299407482147
         }
       ],
       "keywords": [],
@@ -28864,11 +28864,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.32550159096717834
+          "score": 0.32550156116485596
         },
         {
           "label": "Data Management",
-          "score": 0.2906002402305603
+          "score": 0.29060012102127075
         }
       ],
       "keywords": [],
@@ -29135,11 +29135,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.33003732562065125
+          "score": 0.330037385225296
         },
         {
           "label": "RF Systems",
-          "score": 0.30686935782432556
+          "score": 0.3068694472312927
         }
       ],
       "keywords": [],
@@ -29404,11 +29404,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.3713560104370117
+          "score": 0.37135618925094604
         },
         {
           "label": "Novel Applications",
-          "score": 0.3392927348613739
+          "score": 0.33929288387298584
         }
       ],
       "keywords": [],
@@ -29684,11 +29684,11 @@
       "categories": [
         {
           "label": "By Facility Type",
-          "score": 0.3072890639305115
+          "score": 0.30728912353515625
         },
         {
           "label": "Beam Diagnostics",
-          "score": 0.3048569858074188
+          "score": 0.3048568367958069
         }
       ],
       "keywords": [],
@@ -30169,11 +30169,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4006488621234894
+          "score": 0.40064913034439087
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3805523216724396
+          "score": 0.3805522322654724
         }
       ],
       "keywords": [],
@@ -30461,11 +30461,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.3476596772670746
+          "score": 0.34765949845314026
         },
         {
           "label": "By Facility Type",
-          "score": 0.32049739360809326
+          "score": 0.32049745321273804
         }
       ],
       "keywords": [],
@@ -30740,11 +30740,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.46930137276649475
+          "score": 0.46930158138275146
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.4339282810688019
+          "score": 0.43392813205718994
         }
       ],
       "keywords": [],
@@ -30847,11 +30847,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.3362649977207184
+          "score": 0.33626484870910645
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3290216326713562
+          "score": 0.32902154326438904
         }
       ],
       "keywords": [],
@@ -31108,11 +31108,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.4745894968509674
+          "score": 0.47458988428115845
         },
         {
           "label": "Beam Diagnostics",
-          "score": 0.4304634630680084
+          "score": 0.4304634928703308
         }
       ],
       "keywords": [],
@@ -31334,11 +31334,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.4519810378551483
+          "score": 0.4519811272621155
         },
         {
           "label": "Novel Applications",
-          "score": 0.4421435296535492
+          "score": 0.44214367866516113
         }
       ],
       "keywords": [],
@@ -31399,11 +31399,11 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.4049373269081116
+          "score": 0.4049372971057892
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.4035777747631073
+          "score": 0.40357792377471924
         }
       ],
       "keywords": [],
@@ -31677,11 +31677,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.3835187554359436
+          "score": 0.3835188150405884
         },
         {
           "label": "Novel Applications",
-          "score": 0.3551057279109955
+          "score": 0.3551059067249298
         }
       ],
       "keywords": [],
@@ -32670,11 +32670,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.6375433802604675
+          "score": 0.6375433206558228
         },
         {
           "label": "Novel Applications",
-          "score": 0.608309268951416
+          "score": 0.6083093881607056
         }
       ],
       "keywords": [],
@@ -33154,7 +33154,7 @@
         },
         {
           "label": "Beam Diagnostics",
-          "score": 0.36012348532676697
+          "score": 0.3601234555244446
         }
       ],
       "keywords": [],
@@ -33847,11 +33847,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.41237708926200867
+          "score": 0.41237738728523254
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.35755953192710876
+          "score": 0.3575594127178192
         }
       ],
       "keywords": [],
@@ -35118,7 +35118,7 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.33989667892456055
+          "score": 0.3398965001106262
         }
       ],
       "keywords": [],
@@ -35374,7 +35374,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.31445977091789246
+          "score": 0.3144599199295044
         }
       ],
       "keywords": [],
@@ -35555,11 +35555,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3704420030117035
+          "score": 0.3704420328140259
         },
         {
           "label": "Beam Diagnostics",
-          "score": 0.3634631335735321
+          "score": 0.36346346139907837
         }
       ],
       "keywords": [],
@@ -35747,11 +35747,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.4193456768989563
+          "score": 0.4193454384803772
         },
         {
           "label": "Novel Applications",
-          "score": 0.39726394414901733
+          "score": 0.39726418256759644
         }
       ],
       "keywords": [],
@@ -36725,11 +36725,11 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.5471081733703613
+          "score": 0.5471081137657166
         },
         {
           "label": "Novel Applications",
-          "score": 0.43451616168022156
+          "score": 0.4345163106918335
         }
       ],
       "keywords": [],
@@ -36841,11 +36841,11 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.46301138401031494
+          "score": 0.46301132440567017
         },
         {
           "label": "Novel Applications",
-          "score": 0.4437733590602875
+          "score": 0.44377371668815613
         }
       ],
       "keywords": [],
@@ -38107,7 +38107,7 @@
       "categories": [
         {
           "label": "Beam Dynamics",
-          "score": 0.4305451810359955
+          "score": 0.4305451512336731
         },
         {
           "label": "Beam Diagnostics",
@@ -38584,7 +38584,7 @@
         },
         {
           "label": "Novel Applications",
-          "score": 0.44254717230796814
+          "score": 0.44254767894744873
         }
       ],
       "keywords": [],
@@ -39053,11 +39053,11 @@
       "categories": [
         {
           "label": "Operations & Control",
-          "score": 0.4027264714241028
+          "score": 0.40272659063339233
         },
         {
           "label": "By Facility Type",
-          "score": 0.4015280604362488
+          "score": 0.4015282988548279
         }
       ],
       "keywords": [],
@@ -39240,7 +39240,7 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.2912662923336029
+          "score": 0.29126644134521484
         }
       ],
       "keywords": [],
@@ -40069,15 +40069,15 @@
       "categories": [
         {
           "label": "Operations & Control",
-          "score": 0.6891511678695679
+          "score": 0.6891506910324097
         },
         {
           "label": "Novel Applications",
-          "score": 0.6511164307594299
+          "score": 0.6511166095733643
         },
         {
           "label": "Reviews",
-          "score": 0.5217887759208679
+          "score": 0.5217887163162231
         }
       ],
       "keywords": [],
@@ -40508,11 +40508,11 @@
       "categories": [
         {
           "label": "Anomaly Detection & Fault Prediction",
-          "score": 0.31612473726272583
+          "score": 0.3161247968673706
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.3148132562637329
+          "score": 0.3148133456707001
         }
       ],
       "keywords": [],
@@ -40564,11 +40564,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.5846508741378784
+          "score": 0.5846514701843262
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.5221955180168152
+          "score": 0.5221954584121704
         }
       ],
       "keywords": [],
@@ -40776,11 +40776,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.3910481333732605
+          "score": 0.39104828238487244
         },
         {
           "label": "Novel Applications",
-          "score": 0.3761492371559143
+          "score": 0.3761492967605591
         }
       ],
       "keywords": [],
@@ -41400,11 +41400,11 @@
       "categories": [
         {
           "label": "Beam Dynamics",
-          "score": 0.3410167992115021
+          "score": 0.3410169184207916
         },
         {
           "label": "Surrogate Models",
-          "score": 0.33572888374328613
+          "score": 0.3357289433479309
         }
       ],
       "keywords": [],
@@ -41641,11 +41641,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3908974528312683
+          "score": 0.3908977508544922
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.32685670256614685
+          "score": 0.32685667276382446
         }
       ],
       "keywords": [],
@@ -41888,11 +41888,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.35848164558410645
+          "score": 0.35848158597946167
         },
         {
           "label": "Statistics & Trends",
-          "score": 0.35691457986831665
+          "score": 0.3569142818450928
         }
       ],
       "keywords": [],
@@ -42662,11 +42662,11 @@
       "categories": [
         {
           "label": "Beam Diagnostics",
-          "score": 0.32299840450286865
+          "score": 0.322998583316803
         },
         {
           "label": "Novel Applications",
-          "score": 0.3047482967376709
+          "score": 0.3047485947608948
         }
       ],
       "keywords": [],
@@ -42905,11 +42905,11 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.4124571979045868
+          "score": 0.41245725750923157
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.37558504939079285
+          "score": 0.3755849599838257
         }
       ],
       "keywords": [],
@@ -43139,11 +43139,11 @@
       "categories": [
         {
           "label": "Operations & Control",
-          "score": 0.48363015055656433
+          "score": 0.4836299419403076
         },
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.45049312710762024
+          "score": 0.4504930078983307
         }
       ],
       "keywords": [],
@@ -44019,11 +44019,11 @@
       "categories": [
         {
           "label": "Beam Dynamics",
-          "score": 0.36295056343078613
+          "score": 0.36295053362846375
         },
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.29685646295547485
+          "score": 0.2968568205833435
         }
       ],
       "keywords": [],
@@ -44144,6 +44144,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:23:20Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:51Z"
         }
       ],
       "history": [
@@ -44242,9 +44246,13 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:25:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
         }
       ],
-      "last_updated": "2026-12-31T10:25:58Z"
+      "last_updated": "2027-01-01T10:59:30Z"
     },
     "arxiv:2612.08395": {
       "id": "arxiv:2612.08395",
@@ -44266,11 +44274,11 @@
       "categories": [
         {
           "label": "Surrogate Models",
-          "score": 0.42055001854896545
+          "score": 0.42055004835128784
         },
         {
           "label": "Novel Applications",
-          "score": 0.4159916639328003
+          "score": 0.41599196195602417
         }
       ],
       "keywords": [],
@@ -44637,6 +44645,22 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-31T10:26:17Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:09Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:41Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2027-01-01T10:59:35Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2027-01-01T10:59:48Z"
         }
       ],
       "history": [
@@ -44979,9 +45003,25 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:26:17Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:45Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:48Z"
         }
       ],
-      "last_updated": "2026-12-31T10:26:17Z"
+      "last_updated": "2027-01-01T10:59:48Z"
     },
     "arxiv:2612.12438": {
       "id": "arxiv:2612.12438",
@@ -45015,7 +45055,7 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.5609139800071716
+          "score": 0.5609138011932373
         },
         {
           "label": "Data Management",
@@ -45622,6 +45662,34 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:25:58Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:09Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:57Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:57:25Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:57:32Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:58:21Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:58:44Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:59:30Z"
         }
       ],
       "history": [
@@ -46200,9 +46268,37 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:25:59Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:31Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:31Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:31Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:31Z"
         }
       ],
-      "last_updated": "2026-12-31T10:25:59Z"
+      "last_updated": "2027-01-01T10:59:31Z"
     },
     "arxiv:2612.13657": {
       "id": "arxiv:2612.13657",
@@ -46224,11 +46320,11 @@
       "categories": [
         {
           "label": "Tools & Libraries",
-          "score": 0.36200597882270813
+          "score": 0.3620057702064514
         },
         {
           "label": "Novel Applications",
-          "score": 0.36063024401664734
+          "score": 0.3606302738189697
         }
       ],
       "keywords": [],
@@ -46334,6 +46430,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:24:08Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:57:38Z"
         }
       ],
       "history": [
@@ -46416,9 +46516,13 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:25:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:31Z"
         }
       ],
-      "last_updated": "2026-12-31T10:25:58Z"
+      "last_updated": "2027-01-01T10:59:31Z"
     },
     "doi:10.5281/zenodo.24982889": {
       "id": "doi:10.5281/zenodo.24982889",
@@ -46439,11 +46543,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.6045570373535156
+          "score": 0.6045571565628052
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.5723003149032593
+          "score": 0.5723000764846802
         }
       ],
       "keywords": [],
@@ -46542,6 +46646,10 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-31T10:26:17Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2027-01-01T10:59:48Z"
         }
       ],
       "history": [
@@ -46620,9 +46728,13 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:26:17Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:48Z"
         }
       ],
-      "last_updated": "2026-12-31T10:26:17Z"
+      "last_updated": "2027-01-01T10:59:48Z"
     },
     "arxiv:2612.14435": {
       "id": "arxiv:2612.14435",
@@ -46645,11 +46757,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.42796656489372253
+          "score": 0.42796647548675537
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.35411006212234497
+          "score": 0.3541097640991211
         }
       ],
       "keywords": [],
@@ -46912,6 +47024,18 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-31T10:26:02Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:15Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:41Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2027-01-01T10:59:35Z"
         }
       ],
       "history": [
@@ -47150,9 +47274,21 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:26:14Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:45Z"
         }
       ],
-      "last_updated": "2026-12-31T10:26:14Z"
+      "last_updated": "2027-01-01T10:59:45Z"
     },
     "arxiv:2612.17892": {
       "id": "arxiv:2612.17892",
@@ -47176,7 +47312,7 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.37923112511634827
+          "score": 0.37923145294189453
         },
         {
           "label": "Surrogate Models",
@@ -47394,6 +47530,18 @@
         {
           "source": "inspire",
           "seen_at": "2026-12-31T10:26:02Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:15Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:41Z"
+        },
+        {
+          "source": "inspire",
+          "seen_at": "2027-01-01T10:59:35Z"
         }
       ],
       "history": [
@@ -47584,9 +47732,21 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:26:14Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:45Z"
         }
       ],
-      "last_updated": "2026-12-31T10:26:14Z"
+      "last_updated": "2027-01-01T10:59:45Z"
     },
     "arxiv:2612.23844": {
       "id": "arxiv:2612.23844",
@@ -47607,7 +47767,7 @@
       "categories": [
         {
           "label": "Beam Dynamics",
-          "score": 0.3162365257740021
+          "score": 0.3162367343902588
         }
       ],
       "keywords": [],
@@ -47748,6 +47908,14 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:23:04Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:22Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:35Z"
         }
       ],
       "history": [
@@ -47866,9 +48034,17 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:25:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
         }
       ],
-      "last_updated": "2026-12-31T10:25:58Z"
+      "last_updated": "2027-01-01T10:59:30Z"
     },
     "arxiv:2612.25133": {
       "id": "arxiv:2612.25133",
@@ -47888,7 +48064,7 @@
       "categories": [
         {
           "label": "Data Management",
-          "score": 0.4150483012199402
+          "score": 0.4150482416152954
         },
         {
           "label": "Novel Applications",
@@ -47975,6 +48151,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:24:37Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:58:08Z"
         }
       ],
       "history": [
@@ -48033,9 +48213,13 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:25:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:31Z"
         }
       ],
-      "last_updated": "2026-12-31T10:25:58Z"
+      "last_updated": "2027-01-01T10:59:31Z"
     },
     "arxiv:2612.40378": {
       "id": "arxiv:2612.40378",
@@ -48054,11 +48238,11 @@
       "categories": [
         {
           "label": "Beamline Design & Simulation",
-          "score": 0.4192391633987427
+          "score": 0.41923922300338745
         },
         {
           "label": "Novel Applications",
-          "score": 0.4069038927555084
+          "score": 0.4069041907787323
         },
         {
           "label": "Surrogate Models",
@@ -48111,6 +48295,10 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:23:10Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:41Z"
         }
       ],
       "history": [
@@ -48137,9 +48325,13 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:25:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
         }
       ],
-      "last_updated": "2026-12-31T10:25:58Z"
+      "last_updated": "2027-01-01T10:59:30Z"
     },
     "arxiv:2612.45460": {
       "id": "arxiv:2612.45460",
@@ -48161,11 +48353,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.35983341932296753
+          "score": 0.35983359813690186
         },
         {
           "label": "Beam Dynamics",
-          "score": 0.33592742681503296
+          "score": 0.3359275758266449
         }
       ],
       "keywords": [],
@@ -48202,6 +48394,14 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:23:10Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:15Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:56:41Z"
         }
       ],
       "history": [
@@ -48216,9 +48416,17 @@
         {
           "event": "merge",
           "at": "2026-12-31T10:25:58Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
+        },
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:30Z"
         }
       ],
-      "last_updated": "2026-12-31T10:25:58Z"
+      "last_updated": "2027-01-01T10:59:30Z"
     },
     "arxiv:2612.48890": {
       "id": "arxiv:2612.48890",
@@ -48240,11 +48448,11 @@
       "categories": [
         {
           "label": "Novel Applications",
-          "score": 0.3678404688835144
+          "score": 0.36784064769744873
         },
         {
           "label": "Tools & Libraries",
-          "score": 0.3599320650100708
+          "score": 0.35993194580078125
         }
       ],
       "keywords": [],
@@ -48271,10 +48479,19 @@
         {
           "source": "arxiv",
           "seen_at": "2026-12-31T10:24:08Z"
+        },
+        {
+          "source": "arxiv",
+          "seen_at": "2027-01-01T10:57:38Z"
         }
       ],
-      "history": [],
-      "last_updated": "2026-12-31T10:24:08Z"
+      "history": [
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:31Z"
+        }
+      ],
+      "last_updated": "2027-01-01T10:59:31Z"
     },
     "doi:10.1142/s0217751x27500096": {
       "id": "doi:10.1142/s0217751x27500096",
@@ -48304,7 +48521,7 @@
       "categories": [
         {
           "label": "Reinforcement Learning & Autonomous Systems",
-          "score": 0.4986913204193115
+          "score": 0.49869126081466675
         },
         {
           "label": "Surrogate Models",
@@ -48331,10 +48548,19 @@
         {
           "source": "openalex",
           "seen_at": "2026-12-31T10:26:17Z"
+        },
+        {
+          "source": "openalex",
+          "seen_at": "2027-01-01T10:59:48Z"
         }
       ],
-      "history": [],
-      "last_updated": "2026-12-31T10:26:17Z"
+      "history": [
+        {
+          "event": "merge",
+          "at": "2027-01-01T10:59:48Z"
+        }
+      ],
+      "last_updated": "2027-01-01T10:59:48Z"
     }
   }
 }
